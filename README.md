@@ -10,7 +10,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-Guardian_2170-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Prateek__Sahu/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dev-PrateekSahu&style=flat-square&color=7aa2f7)
-![Public Repos](https://img.shields.io/github/followers/dev-PrateekSahu?style=flat-square&color=bb9af7&label=Followers)
+![Followers](https://img.shields.io/github/followers/dev-PrateekSahu?style=flat-square&color=bb9af7&label=Followers)
 
 </div>
 
@@ -40,15 +40,15 @@ I'm a B.Tech CSE student at **IIIT Bhopal** who enjoys building concurrent backe
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=cpp,js,html,css,bash)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=cpp,js,html,css,bash&theme=dark)](https://skillicons.dev)
 
 **Backend, Web & Databases**
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,redis,mongodb,react,vite,tailwind)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,redis,mongodb,react,vite,tailwind&theme=dark)](https://skillicons.dev)
 
 **Developer Tools & Platforms**
 
-[![Tools](https://skillicons.dev/icons?i=docker,git,github,linux,arch,vscode,vercel)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=docker,git,github,linux,arch,vscode,vercel&theme=dark)](https://skillicons.dev)
 
 ---
 
