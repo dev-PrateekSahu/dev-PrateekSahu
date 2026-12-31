@@ -5,12 +5,12 @@ B.Tech CSE @ **IIIT Bhopal** · Backend & Distributed Systems · Competitive Pro
 ---
 
 ### 🏆 Competitive Programming & Highlights
-[![Codeforces](https://img.shields.io/badge/Codeforces-Expert_(1687)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/prateeksahu_45)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Guardian_(2152)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Prateek__Sahu/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-3★_(1700)-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/prateek_sahu16)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Expert_(1894)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/prateeksahu_45)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Guardian_(2170)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Prateek__Sahu/)
 ![ICPC](https://img.shields.io/badge/ICPC-Asia_Chennai_Regionalist_2026-0F172A?style=for-the-badge)
 
-- Solved **1,800+ algorithmic problems** in C++ across Codeforces, LeetCode, and CodeChef.
+- Solved **2,000+ algorithmic problems** in C++ across Codeforces and LeetCode.
+- **Peak Ratings:** **1894 (Expert)** on Codeforces · **2170 (Guardian)** on LeetCode.
 - **Competitive Programming Executive @ Codame (IIIT Bhopal)** — authored problems for *Optigo* (1,800+ participants) and mentored juniors in DSA.
 
 ---
