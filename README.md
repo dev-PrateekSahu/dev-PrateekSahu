@@ -56,7 +56,7 @@ I'm a B.Tech CSE student at **IIIT Bhopal** who enjoys building concurrent backe
 
 ### Contribution Streak
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=dev-PrateekSahu&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=dev-PrateekSahu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ### Contribution Activity Graph
@@ -66,7 +66,7 @@ I'm a B.Tech CSE student at **IIIT Bhopal** who enjoys building concurrent backe
 
 ### Contribution & Commit Overview
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dev-PrateekSahu&theme=tokyo_night" alt="GitHub Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dev-PrateekSahu&theme=tokyonight" alt="GitHub Profile Summary" />
 </div>
 
 ---
